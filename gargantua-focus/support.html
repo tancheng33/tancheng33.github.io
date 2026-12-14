@@ -1,11 +1,11 @@
 <!doctype html>
-<html lang="zh-Hans">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="no-referrer">
-<meta name="description" content="从一帧黑洞开始，选一颗陪你专注的天体。">
-<title>使用指南 · 入轨专注</title>
+<meta name="description" content="Choose a view of the sky, set a timer and start your first session in RuGui Focus.">
+<title>User guide · RuGui Focus | 使用指南 · 入轨专注</title>
 <style>
 :root{color-scheme:dark;--ivory:#ffdfb3;--muted:#aeb1bc;--line:#292b35}
 *{box-sizing:border-box}
@@ -37,23 +37,51 @@ footer{padding:16px 0 48px}.refs{padding:14px 0;border-bottom:1px solid var(--li
 footer p{color:var(--muted)}
 @media(max-width:520px){header{padding-bottom:6px}.hero{padding:37px 0 25px}.hero:before{right:-230px}.hero:after{right:-310px;top:60px}section{padding:22px 0}}
 @media print{html{background:white;color:black}a,h2,small,p,.lead,footer{color:#222}.hero:before,.hero:after{display:none}section{break-inside:avoid}}
+
+html{scroll-padding-top:0}
+#zh{display:none}
+#zh:target{display:block}
+#zh:target~#en{display:none}
+.wrap:lang(en){line-height:1.6}
+.wrap:lang(en) .wordmark{letter-spacing:-.02em;font-size:18px}
+.wrap:lang(en) .hero .lead{max-width:32em}
+.wrap:lang(en) .hero h1{letter-spacing:-.035em;max-width:14.5em}
+.wrap:lang(en) p{line-height:1.68;letter-spacing:.003em}
+.wrap:lang(en) h2{font-weight:600;letter-spacing:-.014em;line-height:1.35;font-size:1.17rem}
+header .brand{display:flex;justify-content:space-between;align-items:center;gap:24px;width:100%}
+header .language{display:inline-flex;align-items:center;gap:.35em;font-size:.85rem;min-height:44px;padding:0 2px;color:var(--ivory)}
+header{padding:18px 0 0;gap:6px}
+nav{column-gap:clamp(15px,5vw,32px)}
+header a:hover{color:#fff}
+@media(max-width:510px){
+.wrap:lang(en) .hero h1{font-size:34px}
+nav{width:100%;justify-content:flex-start;column-gap:20px}
+header .brand{gap:8px}
+header a{font-size:.86rem}
+.wrap:lang(en) section p{font-size:16px}
+.wrap:lang(en) .lead{font-size:17px}
+.wrap:lang(en) .hero{padding:40px 0 28px}
+}
+@media(prefers-contrast:more){p,small,header a{color:#fff}}
 </style>
 </head>
 <body>
-<div class="wrap">
+<div id="zh" class="wrap" lang="zh-Hans">
 <header>
-<div class="wordmark">
-<svg width="36" height="36" viewBox="0 0 44 44" fill="none" stroke="#ffdfb3" aria-hidden="true"><circle cx="22" cy="22" r="13.5" stroke-width="1.6"/><circle cx="22" cy="22" r="16" stroke-opacity=".4"/><ellipse cx="22" cy="22" rx="21" ry="2.8" transform="rotate(-18 22 22)" stroke-width="1.6"/></svg>
-入轨专注</div>
-<nav aria-label="页面"><a aria-current="page" href="support.html">帮助与支持</a><a href="privacy.html">隐私政策</a><a href="subscription.html">订阅与买断说明</a></nav>
+<div class="brand">
+<div class="wordmark"><svg width="36" height="36" viewBox="0 0 44 44" fill="none" stroke="#ffdfb3" aria-hidden="true"><circle cx="22" cy="22" r="13.5" stroke-width="1.6"/><circle cx="22" cy="22" r="16" stroke-opacity=".4"/><ellipse cx="22" cy="22" rx="21" ry="2.8" transform="rotate(-18 22 22)" stroke-width="1.6"/></svg>入轨专注</div>
+<a class="language" href="#en" lang="en"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.6" ry="10"/><path d="M2 12h20"/></svg>English</a>
+</div>
+<nav aria-label="页面"><a aria-current="page" href="support.html#zh">帮助与支持</a><a href="privacy.html#zh">隐私政策</a><a href="subscription.html#zh">订阅说明</a></nav>
 </header>
 <main>
 <div class="hero">
 <div class="en" lang="en">RUGUI FOCUS</div>
 <h1>使用指南</h1>
-<p class="lead">从一帧黑洞开始，选一颗陪你专注的天体。</p>
-<small>Cheng Tan　·　更新于 2026 年 12 月 14 日</small>
+<p class="lead">从影片里的黑洞出发，选一颗天体陪你专注。</p>
+<small>Cheng Tan · 更新于 2026 年 12 月 14 日</small>
 </div>
+<section><h2>怎么开始专注？</h2><p>在首页转动刻度盘或轻点时间选择时长，选一个任务，再点「开始专注」。中途可以暂停，点「继续专注」恢复计时。结束后打开「航行日志」查看记录。</p></section>
 <section><h2>怎样把影片里的黑洞放到首页？</h2><p>打开「星图」里的「深空」，选「金环黑洞」。点「影片机位」，拖动到喜欢的构图，再点「用此机位」。首页会保留这个角度，吸积盘继续流动。再次进入观测台，点「默认机位」即可还原。</p></section>
 <section><h2>哪里可以看完整的跃迁？</h2><p>在首页点「跃迁预览」，随时可以跳过。横屏和竖屏各有一套构图。预览不扣星辉。开场 3.5 秒可以在「影片机位」逐帧看，云海和穿越吸积盘的镜头在完整的 9 秒影片里。</p></section>
 <section><h2>黑洞的实测图是什么样？</h2><p>在「金环黑洞」的观测台点「实测图」，切换 M87* 和人马座 A*，可看射电强度和偏振方向。四幅图都来自事件视界望远镜。金环黑洞是虚构天体，它的金色吸积盘和影片用同一套光路绘制。</p></section>
@@ -66,10 +94,43 @@ footer p{color:var(--muted)}
 <section><h2>在哪里查看专注报告？</h2><p>点「航行日志」里的「专注报告」。任何人都能先看标明为示例的报告。Pro 会根据本机记录自动更新近 7、30、90 天的趋势，对比前一周期，并汇总任务和常用时段。基础统计、七日图表和历史记录免费。</p></section>
 <section><h2>如何使用桌面时钟和省电选项？</h2><p>横置手机，或轻点首页顶部的时钟按钮。轻点时钟区域可唤出控制。长时间使用时，可在「视界控制台」选 24 FPS、降低渲染分辨率，按需关闭常亮，并打开 OLED 微位移。</p></section>
 <section><h2>怎样管理订阅或恢复已购买的权益？</h2><p>点首页的设置按钮，打开「视界控制台」，轻点「入轨专注 Pro」。点「管理订阅」可在 Apple 的界面中查看、切换或取消订阅。更换设备或重新安装后，使用购买时的 Apple 账户，点「恢复购买」。永久买断用户无需订阅。恢复购买只能恢复有效的付费权益，不能恢复本机航行日志。</p></section>
-<section><h2>未显示价格或付款后未解锁，怎么办？</h2><p>确认 App Store 连接和 Apple 账户，稍后点「重新获取方案」或「恢复购买」。若交易正在等待批准，请等待 Apple 返回结果，避免重复付款。若问题持续，可通过下方邮箱说明机型、系统版本、应用版本与复现步骤。请勿发送密码、银行卡信息或手记。</p></section>
+<section><h2>未显示价格或付款后未解锁，怎么办？</h2><p>如果看不到价格，点「重新获取方案」。P01 表示 App Store 没有返回可购买的方案，P04 表示该商店暂不提供这一方案。P02 或 P03 时，请检查网络后重试。商店地区取决于 Apple 账户。已付款却未解锁时，请用购买时的账户点「恢复购买」。等待家人批准期间请勿重复购买。若问题持续，可把页面上的代码、App 版本和复现步骤发送给下方邮箱。请勿发送密码、验证码、付款资料或手记。</p></section>
 <div class="refs"><a href="https://support.apple.com/zh-cn/118428">管理与取消订阅</a><a href="https://support.apple.com/zh-cn/">Apple 支持</a></div>
 </main>
-<footer><p>联系开发者　<a href="mailto:642720202@qq.com">642720202@qq.com</a></p><a href="#top">回到顶部 ↑</a></footer>
+<footer><p>联系开发者　<a href="mailto:642720202@qq.com">642720202@qq.com</a></p><a href="#zh">回到顶部 ↑</a></footer>
+</div>
+<div id="en" class="wrap" lang="en">
+<header>
+<div class="brand">
+<div class="wordmark"><svg width="36" height="36" viewBox="0 0 44 44" fill="none" stroke="#ffdfb3" aria-hidden="true"><circle cx="22" cy="22" r="13.5" stroke-width="1.6"/><circle cx="22" cy="22" r="16" stroke-opacity=".4"/><ellipse cx="22" cy="22" rx="21" ry="2.8" transform="rotate(-18 22 22)" stroke-width="1.6"/></svg>RuGui Focus</div>
+<a class="language" href="#zh" lang="zh-Hans"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.6" ry="10"/><path d="M2 12h20"/></svg>简体中文</a>
+</div>
+<nav aria-label="Pages"><a aria-current="page" href="support.html#en">Support</a><a href="privacy.html#en">Privacy</a><a href="subscription.html#en">Plans</a></nav>
+</header>
+<main>
+<div class="hero">
+<div class="en" lang="en">GUIDE</div>
+<h1>User guide</h1>
+<p class="lead">Choose a view of the sky, set a timer and start your first session in RuGui Focus.</p>
+<small>Cheng Tan · Updated December 14, 2026</small>
+</div>
+<section><h2>How do I start a session?</h2><p>Choose a duration on the dial or tap the time to set a custom length. Pick a task, then tap Start Focus. Tap Pause if you need a break, then Resume. Open the Log to see completed sessions.</p></section>
+<section><h2>Can I keep the black hole from the opening shot?</h2><p>In Atlas, open Deep and choose Golden Halo. Tap Film View, slide to the angle you like, then tap Use View. The disk keeps moving on your home screen. Open the observatory again and tap Default View to reset.</p></section>
+<section><h2>Where is the full flight?</h2><p>Tap Preview on the home screen. The nine-second film has separate portrait and landscape compositions. Skip at any time. The first 3.5 seconds are also available frame by frame in Film View. A preview never costs starlight.</p></section>
+<section><h2>Where can I see observed black holes?</h2><p>Open Golden Halo and tap Radio Images. Switch between M87* and Sagittarius A* for intensity and polarization images from the Event Horizon Telescope. Golden Halo is a fictional model that shares its light paths with the flight.</p></section>
+<section><h2>How do I move around?</h2><p>Tap the object on the home screen to open the observatory. Drag to rotate, pinch to zoom and double-tap to reset. In Controls, move the light or set the speed to zero. Controls vary by object.</p></section>
+<section><h2>Can I save a view?</h2><p>Change the lighting, turn a planet or zoom into an image, then tap Use View. Set speed to zero and tap Use Still for a frozen scene. Open bookmarks in Atlas to see one saved view per object. Press and hold a card to remove its view. Measurement markers and coverage grids stay in the observatory.</p></section>
+<section><h2>How do I explore the binary black holes or a comet?</h2><p>Search Atlas for binary black holes. Tap Alignment to line up the disks. Use Still saves the moment and Resume Motion restarts the simulation. For a comet, search for 67P, open Controls and lower the coma intensity. Switch to Terrain to inspect the nucleus.</p></section>
+<section><h2>Which details are based on observations?</h2><p>The label by each object identifies a telescope image, a map made from observations, an artist’s model, a hypothesis or a fictional object. Turn on Map Coverage for the five large moons of Uranus or Charon. The blue grid estimates where the source maps have little detail. Scale and motion are adjusted for display.</p></section>
+<section><h2>Can I compare two telescope views?</h2><p>Scope has 18 fields. Fifteen include paired images. Open Protostar L1527 or Pillars of Creation and tap Compare. Drag the divider across the image. In Controls, tap Measure and drag points A and B to estimate angular separation. The markers stay in place as you zoom or change bands.</p></section>
+<section><h2>How do discoveries work?</h2><p>You can preview all 80 objects. Use 68 immediately as backgrounds, plus two starter deep-sky objects. Discover more with free starlight. See Discovery Odds for details. You start with 10 starlight and earn two on your first visit each day from day two. Each 25 minutes of completed focus earns one more, with no daily limit. Starlight is never sold. Pro changes neither the earning rate nor the odds.</p></section>
+<section><h2>Where are my reports?</h2><p>Open Log and tap Focus Report. The sample report is free and uses clearly labeled example data. Pro builds rolling 7, 30 and 90-day reports from your own log, with comparisons, tasks and time of day. Basic statistics, the seven-day chart and your full history are free.</p></section>
+<section><h2>How can I save battery in desk clock mode?</h2><p>Turn your phone sideways or tap the clock at the top. Tap the clock face for controls. In Settings choose 24 FPS and a lower resolution. Turn off Keep the Display On if appropriate and enable OLED Pixel Shift.</p></section>
+<section><h2>How do I manage or restore Pro?</h2><p>In Settings, open RuGui Focus Pro. Tap Manage Subscriptions to change or cancel a subscription through Apple. For a new installation, use the original Apple Account and tap Restore Purchases. Lifetime owners don’t need a subscription. Restoring access can’t bring back a deleted local log.</p></section>
+<section><h2>Why are prices missing, or why is Pro still locked?</h2><p>Tap Reload Plans. P01 means the App Store returned no plans. P04 means the current store doesn’t offer a plan. Your Apple Account determines the store. For P02 or P03, check your connection and try again. If you’ve already paid, use Restore Purchases with the original account. Don’t buy again while waiting for approval. For help, use the address below to send the support code, app version and what you tapped. Never send passwords, verification codes, payment details or journal entries.</p></section>
+<div class="refs"><a href="https://support.apple.com/en-us/118428">Cancel a subscription</a><a href="https://support.apple.com/">Apple Support</a></div>
+</main>
+<footer><p>Contact　<a href="mailto:642720202@qq.com">642720202@qq.com</a></p><a href="#en">Back to top ↑</a></footer>
 </div>
 </body>
 </html>
