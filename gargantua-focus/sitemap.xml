@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url>
+    <loc>https://tancheng33.github.io/gargantua-focus/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tancheng33.github.io/gargantua-focus/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tancheng33.github.io/gargantua-focus/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tancheng33.github.io/gargantua-focus/"/>
+  </url>
+  <url>
+    <loc>https://tancheng33.github.io/gargantua-focus/zh/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tancheng33.github.io/gargantua-focus/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tancheng33.github.io/gargantua-focus/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tancheng33.github.io/gargantua-focus/"/>
+  </url>
+  <url>
+    <loc>https://tancheng33.github.io/gargantua-focus/guide/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tancheng33.github.io/gargantua-focus/guide/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tancheng33.github.io/gargantua-focus/zh/guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tancheng33.github.io/gargantua-focus/guide/"/>
+  </url>
+  <url>
+    <loc>https://tancheng33.github.io/gargantua-focus/zh/guide/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tancheng33.github.io/gargantua-focus/guide/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tancheng33.github.io/gargantua-focus/zh/guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tancheng33.github.io/gargantua-focus/guide/"/>
+  </url>
+  <url>
+    <loc>https://tancheng33.github.io/gargantua-focus/guide/worlds/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tancheng33.github.io/gargantua-focus/guide/worlds/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tancheng33.github.io/gargantua-focus/zh/guide/worlds/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tancheng33.github.io/gargantua-focus/guide/worlds/"/>
+  </url>
+  <url>
+    <loc>https://tancheng33.github.io/gargantua-focus/zh/guide/worlds/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tancheng33.github.io/gargantua-focus/guide/worlds/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tancheng33.github.io/gargantua-focus/zh/guide/worlds/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tancheng33.github.io/gargantua-focus/guide/worlds/"/>
+  </url>
+  <url>
+    <loc>https://tancheng33.github.io/gargantua-focus/one-horizon/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://tancheng33.github.io/gargantua-focus/one-horizon/horizon.jpg</video:thumbnail_loc>
+      <video:title>One Horizon | RuGui Focus</video:title>
+      <video:description>Travel from Earth to Golden Halo through 36 simulated worlds. Explore a scene or use it to try a focus timer.</video:description>
+      <video:content_loc>https://tancheng33.github.io/gargantua-focus/one-horizon/wide.mp4</video:content_loc>
+      <video:duration>19</video:duration>
+      <video:publication_date>2026-12-29T08:34:16+08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tancheng33.github.io/gargantua-focus/support.html</loc>
+  </url>
+  <url>
+    <loc>https://tancheng33.github.io/gargantua-focus/privacy.html</loc>
+  </url>
+  <url>
+    <loc>https://tancheng33.github.io/gargantua-focus/subscription.html</loc>
+  </url>
+</urlset>

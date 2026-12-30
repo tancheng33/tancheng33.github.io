@@ -1,1 +1,2 @@
 Sitemap: https://tancheng33.github.io/tingo/sitemap.xml
+Sitemap: https://tancheng33.github.io/gargantua-focus/sitemap.xml
